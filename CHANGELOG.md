@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Version 20506.03
+
+- Added element and grid snapping in Edit Mode.
+- Updated precise position controls, they should be pixel-perfect now.
+
 ## Version 20506.02
 
 - Integrated the addon into Edit Mode. Most anchor settings are now available via Edit Mode and tied to its layouts.
